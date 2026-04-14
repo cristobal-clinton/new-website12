@@ -1,0 +1,2024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <meta name="theme-color" content="#CC0000">
+    
+    <title>Precision Plumbing | Trusted Athens OH Plumbers</title>
+    <meta name="description" content="Precision Plumbing of Athens Ohio - 24/7 emergency service. $99 diagnostic credited toward repair. Licensed & insured.">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ============================================ */
+        /* 1776-STYLE PLUMBING - COMPLETE STYLES         */
+        /* American Theme: Red, White, Blue             */
+        /* ============================================ */
+        
+        :root {
+            --primary-red: #CC0000;
+            --primary-blue: #1A237E;
+            --white: #FFFFFF;
+            --off-white: #F9FAFB;
+            --dark-text: #1F2937;
+            --gray-text: #6B7280;
+            --light-gray: #E5E7EB;
+            --success-green: #10B981;
+            --warning-yellow: #FBBF24;
+            
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 20px;
+            --radius-xl: 28px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--dark-text);
+            background: var(--off-white);
+            line-height: 1.5;
+            overflow-x: hidden;
+        }
+        
+        /* Page Sections (SPA) */
+        .page {
+            display: none;
+            min-height: 100vh;
+        }
+        
+        .page.active {
+            display: block;
+        }
+        
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            z-index: 1000;
+            padding: 16px 24px;
+        }
+        
+        .nav-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--primary-blue);
+            text-decoration: none;
+            cursor: pointer;
+        }
+        
+        .logo i {
+            color: var(--primary-red);
+            font-size: 32px;
+        }
+        
+        .logo span {
+            color: var(--primary-red);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 32px;
+        }
+        
+        .nav-links a {
+            color: var(--dark-text);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary-red);
+        }
+        
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .nav-phone {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--primary-red);
+            color: white;
+            padding: 12px 20px;
+            border-radius: var(--radius-lg);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            transition: all 0.3s;
+        }
+        
+        .nav-phone:hover {
+            background: #AA0000;
+            transform: scale(1.02);
+        }
+        
+        .dropdown-trigger {
+            background: none;
+            border: 2px solid var(--light-gray);
+            border-radius: var(--radius-md);
+            padding: 10px;
+            cursor: pointer;
+            display: none;
+        }
+        
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        
+        .hamburger span {
+            width: 22px;
+            height: 2px;
+            background: var(--dark-text);
+            border-radius: 2px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 140px 24px 80px;
+            background: linear-gradient(135deg, #F0F4FF 0%, #FFF5F5 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        
+        .emergency-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--primary-red);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 100px;
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 24px;
+        }
+        
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 56px);
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+        }
+        
+        .hero h1 span {
+            color: var(--primary-red);
+        }
+        
+        .hero-subtitle {
+            font-size: clamp(18px, 3vw, 22px);
+            color: var(--gray-text);
+            margin-bottom: 32px;
+        }
+        
+        .trust-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            margin-bottom: 40px;
+        }
+        
+        .badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: white;
+            padding: 10px 20px;
+            border-radius: 100px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            font-weight: 600;
+        }
+        
+        .badge i {
+            color: var(--primary-red);
+        }
+        
+        .stars {
+            color: var(--warning-yellow);
+        }
+        
+        .hero-cta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 60px;
+        }
+        
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--primary-red);
+            color: white;
+            padding: 18px 36px;
+            border-radius: var(--radius-lg);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn-primary:hover {
+            background: #AA0000;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(204, 0, 0, 0.3);
+        }
+        
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: white;
+            color: var(--primary-blue);
+            padding: 18px 36px;
+            border-radius: var(--radius-lg);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            border: 2px solid var(--light-gray);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        
+        .btn-secondary:hover {
+            border-color: var(--primary-blue);
+            transform: translateY(-2px);
+        }
+        
+        /* Features Row */
+        .features-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+            margin-top: 40px;
+        }
+        
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .feature-item i {
+            font-size: 24px;
+            color: var(--primary-red);
+        }
+        
+        .feature-item strong {
+            display: block;
+            font-size: 16px;
+        }
+        
+        .feature-item span {
+            font-size: 14px;
+            color: var(--gray-text);
+        }
+        
+        /* Services Section */
+        .section {
+            padding: 80px 24px;
+        }
+        
+        .section-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-tag {
+            display: inline-block;
+            background: rgba(204, 0, 0, 0.1);
+            color: var(--primary-red);
+            padding: 6px 18px;
+            border-radius: 100px;
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 16px;
+        }
+        
+        .section-header h2 {
+            font-size: clamp(32px, 5vw, 44px);
+            font-weight: 800;
+            color: var(--primary-blue);
+            margin-bottom: 16px;
+        }
+        
+        .section-header p {
+            font-size: 18px;
+            color: var(--gray-text);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: var(--radius-xl);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s;
+            border: 1px solid var(--light-gray);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-red);
+        }
+        
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary-red), #FF4444);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+        
+        .service-icon i {
+            font-size: 32px;
+            color: white;
+        }
+        
+        .service-card h3 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--primary-blue);
+        }
+        
+        .service-card p {
+            color: var(--gray-text);
+            margin-bottom: 24px;
+            line-height: 1.7;
+        }
+        
+        .service-link {
+            color: var(--primary-red);
+            text-decoration: none;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: gap 0.3s;
+            cursor: pointer;
+        }
+        
+        .service-link:hover {
+            gap: 12px;
+        }
+        
+        /* Emergency Banner */
+        .emergency-banner {
+            background: linear-gradient(135deg, var(--primary-blue), #283593);
+            color: white;
+            padding: 60px 24px;
+            margin: 40px 0;
+        }
+        
+        .banner-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .banner-content h3 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+        
+        .banner-content p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        
+        .banner-features {
+            display: flex;
+            gap: 30px;
+        }
+        
+        .banner-feature {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .banner-feature i {
+            font-size: 24px;
+            color: var(--warning-yellow);
+        }
+        
+        /* County List */
+        .county-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 12px;
+            margin: 40px 0;
+        }
+        
+        .county-item {
+            background: white;
+            padding: 16px 20px;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            border: 1px solid var(--light-gray);
+            text-align: center;
+        }
+        
+        .zip-example {
+            background: rgba(204, 0, 0, 0.05);
+            padding: 30px;
+            border-radius: var(--radius-lg);
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .zip-example input {
+            padding: 16px 20px;
+            border: 2px solid var(--light-gray);
+            border-radius: var(--radius-lg);
+            font-size: 18px;
+            width: 200px;
+            text-align: center;
+            margin-right: 12px;
+        }
+        
+        /* City Cards */
+        .city-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            margin-top: 40px;
+        }
+        
+        .city-card {
+            background: white;
+            padding: 30px;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--light-gray);
+            transition: all 0.3s;
+        }
+        
+        .city-card:hover {
+            border-color: var(--primary-red);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+        
+        .city-card h4 {
+            font-size: 22px;
+            color: var(--primary-blue);
+            margin-bottom: 8px;
+        }
+        
+        .city-zip {
+            color: var(--gray-text);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        
+        .city-card ul {
+            list-style: none;
+            margin-top: 16px;
+        }
+        
+        .city-card li {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        
+        .city-card li i {
+            color: var(--success-green);
+            font-size: 14px;
+        }
+        
+        /* Testimonials */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--light-gray);
+        }
+        
+        .testimonial-stars {
+            color: var(--warning-yellow);
+            margin-bottom: 16px;
+        }
+        
+        .testimonial-text {
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-red);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 18px;
+        }
+        
+        .author-info h5 {
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        
+        .author-info p {
+            font-size: 14px;
+            color: var(--gray-text);
+        }
+        
+        /* FAQ Accordion */
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background: white;
+            border: 1px solid var(--light-gray);
+            border-radius: var(--radius-md);
+            margin-bottom: 12px;
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            padding: 20px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 18px;
+        }
+        
+        .faq-question i {
+            color: var(--primary-red);
+            transition: transform 0.3s;
+        }
+        
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            padding: 0 24px;
+        }
+        
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 0 24px 24px;
+        }
+        
+        .faq-answer p {
+            color: var(--gray-text);
+            line-height: 1.7;
+        }
+        
+        /* Footer */
+        .footer {
+            background: var(--primary-blue);
+            color: white;
+            padding: 60px 24px 30px;
+        }
+        
+        .footer-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-section h4 {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        
+        .footer-section a,
+        .footer-section p {
+            display: block;
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            margin-bottom: 12px;
+            font-size: 15px;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+        
+        .footer-section a:hover {
+            color: white;
+        }
+        
+        .footer-section i {
+            width: 24px;
+            color: var(--warning-yellow);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            padding-top: 30px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+        
+        .footer-license {
+            display: flex;
+            gap: 24px;
+        }
+        
+        /* Contact Form */
+        .contact-form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: var(--radius-xl);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+        
+        .form-group {
+            margin-bottom: 24px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid var(--light-gray);
+            border-radius: var(--radius-md);
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-red);
+        }
+        
+        /* Track Order */
+        .track-container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .track-box {
+            background: white;
+            padding: 40px;
+            border-radius: var(--radius-xl);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+        
+        .order-progress {
+            display: flex;
+            justify-content: space-between;
+            margin: 40px 0;
+            position: relative;
+        }
+        
+        .order-progress::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 30px;
+            right: 30px;
+            height: 2px;
+            background: var(--light-gray);
+            z-index: 1;
+        }
+        
+        .progress-step {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+        
+        .step-circle {
+            width: 40px;
+            height: 40px;
+            background: white;
+            border: 3px solid var(--light-gray);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 8px;
+            font-weight: 700;
+        }
+        
+        .progress-step.completed .step-circle {
+            background: var(--success-green);
+            border-color: var(--success-green);
+            color: white;
+        }
+        
+        .progress-step.active .step-circle {
+            border-color: var(--primary-red);
+            color: var(--primary-red);
+        }
+        
+        /* Admin Dashboard */
+        .admin-login {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .login-card {
+            background: white;
+            padding: 48px;
+            border-radius: var(--radius-xl);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        .admin-dashboard {
+            padding: 100px 24px 40px;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 24px;
+            border-radius: var(--radius-lg);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        
+        .stat-card h3 {
+            font-size: 36px;
+            color: var(--primary-red);
+            margin-bottom: 4px;
+        }
+        
+        .order-list {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        
+        .order-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .order-item:last-child {
+            border-bottom: none;
+        }
+        
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .modal.active {
+            display: flex;
+        }
+        
+        .modal-content {
+            background: white;
+            max-width: 450px;
+            width: 90%;
+            padding: 40px;
+            border-radius: var(--radius-xl);
+            text-align: center;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .nav-phone span {
+                display: none;
+            }
+            
+            .nav-phone {
+                padding: 10px 16px;
+            }
+            
+            .dropdown-trigger {
+                display: block;
+            }
+            
+            .hero {
+                padding: 120px 20px 60px;
+            }
+            
+            .banner-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .banner-features {
+                flex-direction: column;
+            }
+            
+            .order-progress span {
+                display: none;
+            }
+        }
+        
+        /* Utilities */
+        .hidden {
+            display: none !important;
+        }
+        
+        .test-mode-badge {
+            background: var(--warning-yellow);
+            color: var(--dark-text);
+            padding: 4px 12px;
+            border-radius: 100px;
+            font-size: 12px;
+            font-weight: 700;
+            margin-left: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ============================================ -->
+<!-- PAGE 1: HOME                                  -->
+<!-- ============================================ -->
+<div id="homePage" class="page active">
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" id="mainLogo">
+                <i class="fas fa-wrench"></i>
+                Precision<span>Plumbing</span>
+            </div>
+            
+            <div class="nav-links">
+                <a onclick="showPage('home')">Home</a>
+                <a onclick="showPage('services')">Services</a>
+                <a onclick="showPage('contact')">Book Now</a>
+                <a onclick="showPage('track')">Track Order</a>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="tel:+17408183941" class="nav-phone">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>(740) 818-3941</span>
+                </a>
+                <button class="dropdown-trigger" onclick="toggleMobileMenu()">
+                    <span class="hamburger">
+                        <span></span><span></span><span></span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="emergency-tag">
+                <i class="fas fa-exclamation-triangle"></i>
+                24/7 emergency dispatch • Upfront costs • Google Verified
+            </div>
+            
+            <h1>
+                Trusted Athens OH Plumbers<br>
+                <span>Proudly serving Athens & surrounding areas</span>
+            </h1>
+            
+            <p class="hero-subtitle">
+                Schedule a licensed Precision Plumbing professional for same-day repairs,<br>
+                drain cleaning, and water heater help. $99 diagnostic credited toward repair.
+            </p>
+            
+            <div class="trust-badges">
+                <div class="badge">
+                    <i class="fas fa-clock"></i>
+                    24/7 master plumbers
+                </div>
+                <div class="badge">
+                    <i class="fas fa-shield-alt"></i>
+                    Licensed & Insured
+                </div>
+                <div class="badge">
+                    <i class="fab fa-google"></i>
+                    Google Verified
+                </div>
+                <div class="badge stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                    4.9 • 200+ reviews
+                </div>
+            </div>
+            
+            <div class="hero-cta">
+                <button class="btn-primary" onclick="showPage('contact')">
+                    <i class="fas fa-calendar-check"></i>
+                    Schedule Service
+                </button>
+                <a href="tel:+17408183941" class="btn-secondary">
+                    <i class="fas fa-phone-alt"></i>
+                    Call Now: (740) 818-3941
+                </a>
+            </div>
+            
+            <div class="features-row">
+                <div class="feature-item">
+                    <i class="fas fa-bolt"></i>
+                    <div>
+                        <strong>Live dispatch in under 60 seconds</strong>
+                        <span>GPS ETA updates & photo introductions</span>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-truck"></i>
+                    <div>
+                        <strong>Fully stocked trucks</strong>
+                        <span>Same-day fixes, parts on hand</span>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-medal"></i>
+                    <div>
+                        <strong>15+ Years Experience</strong>
+                        <span>Master plumbers, background-checked</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Our Services</span>
+                <h2>Trusted Plumbing Solutions</h2>
+                <p>Licensed professionals ready to solve any plumbing issue in Athens</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Drain Cleaning & Hydrojetting</h3>
+                    <p>From tough clogs to root intrusions, we clear drains with advanced snaking and high-pressure jetting. Includes camera inspection.</p>
+                    <a class="service-link" onclick="showPage('contact')">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-house-flood"></i>
+                    </div>
+                    <h3>Sewer Line Services</h3>
+                    <p>Lifetime-warrantied replacements and trenchless options including bursting and lining. Permanent solutions built to last.</p>
+                    <a class="service-link" onclick="showPage('contact')">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-temperature-high"></i>
+                    </div>
+                    <h3>Water Heater Installation</h3>
+                    <p>Same-day replacement for gas, electric, or tankless units. Backed by 6-year full coverage and installed right the first time.</p>
+                    <a class="service-link" onclick="showPage('contact')">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Emergency Banner -->
+    <section class="emergency-banner">
+        <div class="banner-container">
+            <div class="banner-content">
+                <h3>Emergency Plumbing — Rapid Response</h3>
+                <p>Burst pipes, sewer backups, or no hot water — talk to a master plumber now.</p>
+            </div>
+            <div class="banner-features">
+                <div class="banner-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Licensed & Insured</span>
+                </div>
+                <div class="banner-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>$99 diagnostic credited if hired</span>
+                </div>
+                <div class="banner-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Upfront pricing</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Service Area -->
+    <section class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Service Area</span>
+                <h2>Serving Athens & Central Ohio</h2>
+                <p>From Athens to surrounding counties — same-day availability in most areas</p>
+            </div>
+            
+            <div class="county-grid">
+                <div class="county-item">Athens County</div>
+                <div class="county-item">Washington County</div>
+                <div class="county-item">Morgan County</div>
+                <div class="county-item">Perry County</div>
+                <div class="county-item">Hocking County</div>
+                <div class="county-item">Vinton County</div>
+                <div class="county-item">Meigs County</div>
+                <div class="county-item">Gallia County</div>
+                <div class="county-item">Jackson County</div>
+                <div class="county-item">Fairfield County</div>
+                <div class="county-item">Muskingum County</div>
+                <div class="county-item">Ross County</div>
+            </div>
+            
+            <div class="zip-example">
+                <p style="margin-bottom: 16px; font-weight: 600;">
+                    <i class="fas fa-map-pin" style="color: var(--primary-red);"></i>
+                    Example: 45701 • 50 mile radius • GPS routed dispatch
+                </p>
+                <input type="text" placeholder="Enter ZIP code" value="45701">
+                <button class="btn-primary" style="padding: 16px 24px;">Check Coverage</button>
+                <p style="margin-top: 16px; font-size: 14px; opacity: 0.7;">
+                    If you are just outside the radius, contact us — we often accommodate nearby ZIPs.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- City Cards -->
+    <section class="section" style="background: #F0F4FF;">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Local Landing Pages</span>
+                <h2>Service Areas Optimized for Ohio Searches</h2>
+            </div>
+            
+            <div class="city-grid">
+                <div class="city-card">
+                    <h4>Athens, OH</h4>
+                    <div class="city-zip">ZIP 45701</div>
+                    <p>Priority for emergency queries near Ohio University and uptown Athens.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Same-day drain cleaning</li>
+                        <li><i class="fas fa-check-circle"></i> Neighborhood trust signals</li>
+                    </ul>
+                </div>
+                
+                <div class="city-card">
+                    <h4>The Plains, OH</h4>
+                    <div class="city-zip">ZIP 45780</div>
+                    <p>Focused on residential plumbing and water heater replacement.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Sewer lining & trenchless</li>
+                        <li><i class="fas fa-check-circle"></i> Financing options available</li>
+                    </ul>
+                </div>
+                
+                <div class="city-card">
+                    <h4>Nelsonville, OH</h4>
+                    <div class="city-zip">ZIP 45764</div>
+                    <p>Targeting older homes with clay sewer laterals and well pump service.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Emergency response 24/7</li>
+                        <li><i class="fas fa-check-circle"></i> Permit pulls handled</li>
+                    </ul>
+                </div>
+                
+                <div class="city-card">
+                    <h4>Albany, OH</h4>
+                    <div class="city-zip">ZIP 45710</div>
+                    <p>Heritage home repipes and water quality testing in well communities.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Tankless install specialists</li>
+                        <li><i class="fas fa-check-circle"></i> Financing CTA included</li>
+                    </ul>
+                </div>
+                
+                <div class="city-card">
+                    <h4>Chauncey, OH</h4>
+                    <div class="city-zip">ZIP 45719</div>
+                    <p>Reinforces zero-click opportunities with drain cleaning visuals.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> GBP posts & coupons</li>
+                        <li><i class="fas fa-check-circle"></i> Google review snippets</li>
+                    </ul>
+                </div>
+                
+                <div class="city-card">
+                    <h4>Coolville, OH</h4>
+                    <div class="city-zip">ZIP 45723</div>
+                    <p>Addressing sump pumps, waterproofing, and repipe solutions.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Emergency crews ready</li>
+                        <li><i class="fas fa-check-circle"></i> Water treatment resources</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials -->
+    <section class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2>What Our Customers Say</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Fixed our sewer backup at 2 a.m.—no mess, fair price. The technician was professional and explained everything clearly."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JR</div>
+                        <div class="author-info">
+                            <h5>Janelle R.</h5>
+                            <p>Athens, OH</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Hydro-jetting cleared 40 years of roots. Pipes look brand new on camera. Worth every penny!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MD</div>
+                        <div class="author-info">
+                            <h5>Mark D.</h5>
+                            <p>The Plains, OH</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"They replaced our water heater the same day and handled the warranty paperwork. Excellent service!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">LS</div>
+                        <div class="author-info">
+                            <h5>Lori S.</h5>
+                            <p>Nelsonville, OH</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="section" style="background: #F9FAFB;">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Have Questions?</span>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        How does the $99 dispatch & diagnose visit work?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A licensed tech assesses the issue and shows options on site. If you hire us to do the work, the $99 is credited toward the job.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        What warranties do you provide?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Standard workmanship is covered for one year. Water heater installs come with a 6-year manufacturer warranty.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        Are you licensed and insured?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes — OH license #PLUMB-2026-ATH and $1,000,000 general liability. Our technicians are background-checked.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        Do you offer financing?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes. We partner with HelloRates and Turns. Ask about financing options during your estimate.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        Do you serve my area?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We cover Athens County and 11+ surrounding counties. Use the ZIP checker above to confirm coverage.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        Will you install customer-supplied parts?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>In many cases, yes — at the plumber's discretion. Customer-supplied parts carry no warranty.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Precision Plumbing</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 8272 New Marshfield Rd</p>
+                    <p>Athens, OH 45701</p>
+                    <p><i class="fas fa-phone-alt"></i> (740) 818-3941</p>
+                    <p><i class="fas fa-envelope"></i> help@precisionplumbing.com</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a onclick="showPage('home')">Home</a>
+                    <a onclick="showPage('services')">Services</a>
+                    <a onclick="showPage('contact')">Book Now</a>
+                    <a onclick="showPage('track')">Track Order</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <a onclick="showPage('services')">Drain Cleaning</a>
+                    <a onclick="showPage('services')">Sewer Line Repair</a>
+                    <a onclick="showPage('services')">Water Heaters</a>
+                    <a onclick="showPage('services')">Emergency Repairs</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                    <a href="#"><i class="fab fa-google"></i> Google</a>
+                    <a href="#"><i class="fab fa-yelp"></i> Yelp</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div>
+                    &copy; 2026 Precision Plumbing of Athens Ohio LLC. All rights reserved.
+                </div>
+                <div class="footer-license">
+                    <span>OH License #PLUMB-2026-ATH</span>
+                    <span>Licensed & Insured</span>
+                    <span>Google Verified</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<!-- ============================================ -->
+<!-- PAGE 2: SERVICES                              -->
+<!-- ============================================ -->
+<div id="servicesPage" class="page">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" onclick="showPage('home')">
+                <i class="fas fa-wrench"></i>
+                Precision<span>Plumbing</span>
+            </div>
+            <div class="nav-links">
+                <a onclick="showPage('home')">Home</a>
+                <a onclick="showPage('services')">Services</a>
+                <a onclick="showPage('contact')">Book Now</a>
+                <a onclick="showPage('track')">Track Order</a>
+            </div>
+            <div class="nav-actions">
+                <a href="tel:+17408183941" class="nav-phone">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>(740) 818-3941</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    <section class="hero" style="min-height: 40vh; padding: 120px 24px 40px;">
+        <div class="hero-container">
+            <h1 style="font-size: 48px;">Our Plumbing Services</h1>
+            <p style="font-size: 20px; color: var(--gray-text);">Professional solutions for every plumbing need in Athens, OH</p>
+        </div>
+    </section>
+    
+    <section class="section">
+        <div class="section-container">
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-water"></i></div>
+                    <h3>Emergency Repairs</h3>
+                    <p>Fast response for burst pipes, major leaks, and flooding. We arrive within 30-60 minutes.</p>
+                    <a class="service-link" onclick="goToContact('Emergency Repairs')">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-temperature-high"></i></div>
+                    <h3>Water Heater Services</h3>
+                    <p>Installation, repair, and maintenance for all types. Tankless, electric, and gas.</p>
+                    <a class="service-link" onclick="goToContact('Water Heater Services')">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-drain"></i></div>
+                    <h3>Drain Cleaning</h3>
+                    <p>Hydro-jetting and professional snaking for any clog. Camera inspection included.</p>
+                    <a class="service-link" onclick="goToContact('Drain Cleaning')">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-toilet"></i></div>
+                    <h3>Toilet & Fixture</h3>
+                    <p>Repairs, replacements, and new installations done right the first time.</p>
+                    <a class="service-link" onclick="goToContact('Toilet Repair')">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-faucet"></i></div>
+                    <h3>Faucet & Sink</h3>
+                    <p>Leak repair, cartridge replacement, and new fixture installation.</p>
+                    <a class="service-link" onclick="goToContact('Faucet Repair')">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-wrench"></i></div>
+                    <h3>Pipe Repair & Repiping</h3>
+                    <p>Expert pipe repair for leaks, corrosion, and damage. Full home repiping available.</p>
+                    <a class="service-link" onclick="goToContact('Pipe Repair')">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-bottom" style="border: none; justify-content: center;">
+                <div>&copy; 2026 Precision Plumbing of Athens Ohio LLC.</div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<!-- ============================================ -->
+<!-- PAGE 3: CONTACT / BOOKING                     -->
+<!-- ============================================ -->
+<div id="contactPage" class="page">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" onclick="showPage('home')">
+                <i class="fas fa-wrench"></i>
+                Precision<span>Plumbing</span>
+            </div>
+            <div class="nav-links">
+                <a onclick="showPage('home')">Home</a>
+                <a onclick="showPage('services')">Services</a>
+                <a onclick="showPage('contact')">Book Now</a>
+                <a onclick="showPage('track')">Track Order</a>
+            </div>
+            <div class="nav-actions">
+                <a href="tel:+17408183941" class="nav-phone">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>(740) 818-3941</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    <section class="section" style="padding-top: 120px;">
+        <div class="section-container">
+            <div class="contact-form-container">
+                <h2 style="margin-bottom: 8px;">Book Your Service</h2>
+                <p style="margin-bottom: 32px; color: var(--gray-text);">$99 diagnostic credited toward repair</p>
+                
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" id="customerName" required placeholder="John Smith">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Service Needed *</label>
+                        <select id="serviceSelect" required>
+                            <option value="">Select a service...</option>
+                            <option value="Emergency Repairs">Emergency Repairs</option>
+                            <option value="Water Heater Services">Water Heater Services</option>
+                            <option value="Drain Cleaning">Drain Cleaning</option>
+                            <option value="Toilet Repair">Toilet Repair</option>
+                            <option value="Faucet Repair">Faucet Repair</option>
+                            <option value="Pipe Repair">Pipe Repair</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" id="customerPhone" required placeholder="(740) 555-0123">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Service Address *</label>
+                        <input type="text" id="customerAddress" required placeholder="123 Main St, Athens, OH">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Additional Notes</label>
+                        <textarea id="orderNotes" rows="3" placeholder="Any specific details..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="width: 100%;">
+                        <i class="fas fa-calendar-check"></i>
+                        Book Appointment
+                    </button>
+                    
+                    <p style="margin-top: 20px; font-size: 14px; color: var(--gray-text); text-align: center;">
+                        <i class="fas fa-lock"></i>
+                        We'll respond within 15 minutes. $99 diagnostic credited if hired.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-bottom" style="border: none; justify-content: center;">
+                <div>&copy; 2026 Precision Plumbing of Athens Ohio LLC.</div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<!-- ============================================ -->
+<!-- PAGE 4: TRACK ORDER                          -->
+<!-- ============================================ -->
+<div id="trackPage" class="page">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" onclick="showPage('home')">
+                <i class="fas fa-wrench"></i>
+                Precision<span>Plumbing</span>
+            </div>
+            <div class="nav-links">
+                <a onclick="showPage('home')">Home</a>
+                <a onclick="showPage('services')">Services</a>
+                <a onclick="showPage('contact')">Book Now</a>
+                <a onclick="showPage('track')">Track Order</a>
+            </div>
+            <div class="nav-actions">
+                <a href="tel:+17408183941" class="nav-phone">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>(740) 818-3941</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    <section class="section" style="padding-top: 120px;">
+        <div class="track-container">
+            <div class="track-box" id="lookupSection">
+                <i class="fas fa-search-location" style="font-size: 48px; color: var(--primary-red); margin-bottom: 20px;"></i>
+                <h2>Track Your Plumber</h2>
+                <p style="margin-bottom: 24px;">Enter your order number to see real-time status</p>
+                
+                <div style="display: flex; gap: 12px; margin-bottom: 20px;">
+                    <input type="text" id="orderIdInput" placeholder="Order # (e.g., ORD-2026-001)" style="flex: 1; padding: 16px; border: 2px solid var(--light-gray); border-radius: var(--radius-md);">
+                    <button class="btn-primary" onclick="trackOrder()">Track</button>
+                </div>
+                
+                <p style="margin: 20px 0;">
+                    <i class="fas fa-question-circle"></i>
+                    Lost your order number?
+                </p>
+                <div style="display: flex; gap: 12px;">
+                    <input type="tel" id="lookupPhone" placeholder="Enter your phone number" style="flex: 1; padding: 16px; border: 2px solid var(--light-gray); border-radius: var(--radius-md);">
+                    <button class="btn-secondary" onclick="lookupByPhone()">Find My Order</button>
+                </div>
+                
+                <p style="margin-top: 24px; font-size: 14px; opacity: 0.7;">
+                    <i class="fas fa-info-circle"></i>
+                    Demo Order: ORD-2026-001
+                </p>
+            </div>
+            
+            <div class="track-box" id="orderDetails" style="display: none;">
+                <h2 id="orderNumber">Order #ORD-2026-001</h2>
+                <span id="orderStatus" style="background: var(--primary-red); color: white; padding: 6px 16px; border-radius: 100px; font-size: 14px;">Plumber Assigned</span>
+                
+                <div class="order-progress">
+                    <div class="progress-step completed">
+                        <div class="step-circle">1</div>
+                        <span>Order Placed</span>
+                    </div>
+                    <div class="progress-step active">
+                        <div class="step-circle">2</div>
+                        <span>Plumber Assigned</span>
+                    </div>
+                    <div class="progress-step">
+                        <div class="step-circle">3</div>
+                        <span>On The Way</span>
+                    </div>
+                    <div class="progress-step">
+                        <div class="step-circle">4</div>
+                        <span>Completed</span>
+                    </div>
+                </div>
+                
+                <div style="background: var(--off-white); padding: 20px; border-radius: var(--radius-md); margin: 20px 0;">
+                    <p><strong>Plumber:</strong> Mike S. (4.9 ⭐)</p>
+                    <p><strong>ETA:</strong> 15-20 minutes</p>
+                    <p><strong>Service:</strong> <span id="trackService">Emergency Repairs</span></p>
+                    <p><strong>Price Estimate:</strong> $199 - $349</p>
+                </div>
+                
+                <button class="btn-primary" onclick="markJobComplete()">
+                    <i class="fas fa-check-circle"></i>
+                    Job Completed
+                </button>
+                
+                <button class="btn-secondary" style="margin-top: 12px;" onclick="showPage('home')">
+                    Back to Home
+                </button>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-bottom" style="border: none; justify-content: center;">
+                <div>&copy; 2026 Precision Plumbing of Athens Ohio LLC.</div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<!-- ============================================ -->
+<!-- PAGE 5: ADMIN DASHBOARD (Hidden)              -->
+<!-- ============================================ -->
+<div id="adminPage" class="page">
+    
+    <!-- Login Screen -->
+    <div id="adminLoginScreen" class="admin-login">
+        <div class="login-card">
+            <i class="fas fa-lock" style="font-size: 48px; color: var(--primary-red); margin-bottom: 20px;"></i>
+            <h2>Admin Portal</h2>
+            <p style="margin-bottom: 24px;">Enter password to access dashboard</p>
+            
+            <div class="form-group">
+                <input type="password" id="adminPassword" placeholder="Enter password">
+            </div>
+            
+            <button class="btn-primary" onclick="adminLogin()" style="width: 100%;">
+                Access Dashboard
+            </button>
+            
+            <p style="margin-top: 20px; font-size: 14px; opacity: 0.7;">
+                <i class="fas fa-info-circle"></i>
+                Demo: admin123
+            </p>
+        </div>
+    </div>
+    
+    <!-- Dashboard Screen -->
+    <div id="adminDashboardScreen" style="display: none;">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-wrench"></i>
+                    Admin<span>Panel</span>
+                </div>
+                <div class="nav-actions">
+                    <button class="btn-secondary" onclick="loadDashboard()">
+                        <i class="fas fa-sync-alt"></i>
+                    </button>
+                    <button class="btn-secondary" onclick="adminLogout()">
+                        <i class="fas fa-sign-out-alt"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+        
+        <div class="admin-dashboard">
+            <div class="section-container">
+                
+                <div style="margin-bottom: 24px;">
+                    <button class="btn-secondary" id="testModeToggle" onclick="toggleTestMode()">
+                        <i class="fas fa-flask"></i>
+                        <span>Test Mode: OFF</span>
+                    </button>
+                </div>
+                
+                <div id="testModeBanner" style="display: none; background: var(--warning-yellow); padding: 16px; border-radius: var(--radius-md); margin-bottom: 24px;">
+                    🧪 TEST MODE ACTIVE - Orders placed now will be marked as TEST
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3 id="activeOrdersCount">0</h3>
+                        <p>Active Orders</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="completedTodayCount">0</h3>
+                        <p>Completed Today</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="availablePlumbersCount">4</h3>
+                        <p>Plumbers Available</p>
+                    </div>
+                </div>
+                
+                <div class="order-list">
+                    <h3 style="margin-bottom: 20px;">Active Orders</h3>
+                    <div id="activeOrdersList">
+                        <div class="order-item">
+                            <div>
+                                <strong>ORD-2026-001</strong> - John Doe<br>
+                                <small>Emergency Repairs • 123 Main St</small>
+                            </div>
+                            <div>
+                                <button class="btn-primary" style="padding: 8px 16px;">Accept</button>
+                                <button class="btn-secondary" style="padding: 8px 16px;">Decline</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Success Modal -->
+<div class="modal" id="successModal">
+    <div class="modal-content">
+        <i class="fas fa-check-circle" style="font-size: 64px; color: var(--success-green); margin-bottom: 20px;"></i>
+        <h2>Booking Confirmed!</h2>
+        <p style="margin: 20px 0;">Your order number is:</p>
+        <div style="font-size: 32px; font-weight: 800; color: var(--primary-red);" id="newOrderNumber">ORD-2026-XXX</div>
+        <p style="margin: 20px 0;">We'll contact you within 15 minutes.</p>
+        <button class="btn-primary" onclick="closeModal()">Close</button>
+        <button class="btn-secondary" onclick="showPage('track'); closeModal();">Track Order</button>
+    </div>
+</div>
+
+<script>
+    // ============================================
+    // COMPLETE JAVASCRIPT - ALL FUNCTIONALITY
+    // ============================================
+    
+    // Configuration
+    const CONFIG = {
+        phone: '+17408183941',
+        adminPassword: 'admin123',
+        googleReviewLink: 'https://maps.app.goo.gl/HQ1sGWb8jXJERXgYA'
+    };
+    
+    let testModeEnabled = false;
+    let currentOrder = null;
+    let logoClickCount = 0;
+    let clickTimer = null;
+    
+    // Initialize storage
+    function initStorage() {
+        if (!localStorage.getItem('plumbing_orders')) {
+            const defaultOrders = [{
+                orderId: 'ORD-2026-001',
+                customer: 'John Doe',
+                service: 'Emergency Repairs',
+                status: 'plumber_assigned',
+                plumberId: 1,
+                address: '123 Court St, Athens, OH',
+                phone: '+17405550123',
+                createdAt: new Date().toISOString(),
+                price: { min: 199, max: 349 },
+                isTest: false
+            }];
+            localStorage.setItem('plumbing_orders', JSON.stringify(defaultOrders));
+        }
+        if (!localStorage.getItem('plumbing_completed')) {
+            localStorage.setItem('plumbing_completed', JSON.stringify([]));
+        }
+    }
+    
+    initStorage();
+    
+    // Page Navigation
+    function showPage(page) {
+        document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+        document.getElementById(page + 'Page').classList.add('active');
+        window.scrollTo(0, 0);
+        
+        if (page === 'admin') {
+            document.getElementById('adminLoginScreen').style.display = 'flex';
+            document.getElementById('adminDashboardScreen').style.display = 'none';
+        }
+    }
+    
+    // FAQ Toggle
+    function toggleFAQ(element) {
+        element.classList.toggle('active');
+    }
+    
+    // Go to contact with service pre-selected
+    function goToContact(service) {
+        showPage('contact');
+        const select = document.getElementById('serviceSelect');
+        if (select) {
+            for (let option of select.options) {
+                if (option.value === service) {
+                    option.selected = true;
+                    break;
+                }
+            }
+        }
+    }
+    
+    // Booking Form Submit
+    document.getElementById('bookingForm')?.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const orderId = 'ORD-2026-' + String(Math.floor(Math.random() * 1000)).padStart(3, '0');
+        const newOrder = {
+            orderId: orderId,
+            customer: document.getElementById('customerName').value,
+            service: document.getElementById('serviceSelect').value,
+            status: 'pending',
+            address: document.getElementById('customerAddress').value,
+            phone: document.getElementById('customerPhone').value,
+            notes: document.getElementById('orderNotes').value,
+            createdAt: new Date().toISOString(),
+            price: { min: 99, max: 399 },
+            isTest: testModeEnabled
+        };
+        
+        const orders = JSON.parse(localStorage.getItem('plumbing_orders') || '[]');
+        orders.push(newOrder);
+        localStorage.setItem('plumbing_orders', JSON.stringify(orders));
+        sessionStorage.setItem('last_order_id', orderId);
+        
+        document.getElementById('newOrderNumber').textContent = orderId;
+        document.getElementById('successModal').classList.add('active');
+        this.reset();
+    });
+    
+    function closeModal() {
+        document.getElementById('successModal').classList.remove('active');
+    }
+    
+    // Track Order
+    function trackOrder() {
+        const orderId = document.getElementById('orderIdInput').value.trim() || 'ORD-2026-001';
+        const orders = JSON.parse(localStorage.getItem('plumbing_orders') || '[]');
+        const completed = JSON.parse(localStorage.getItem('plumbing_completed') || '[]');
+        const order = [...orders, ...completed].find(o => o.orderId === orderId);
+        
+        if (order) {
+            displayOrder(order);
+        } else {
+            alert('Order not found. Try demo: ORD-2026-001');
+        }
+    }
+    
+    function lookupByPhone() {
+        const phone = document.getElementById('lookupPhone').value.trim().replace(/\D/g, '');
+        if (!phone) { alert('Enter phone number'); return; }
+        
+        const orders = JSON.parse(localStorage.getItem('plumbing_orders') || '[]');
+        const completed = JSON.parse(localStorage.getItem('plumbing_completed') || '[]');
+        const order = [...orders, ...completed].find(o => (o.phone || '').replace(/\D/g, '').includes(phone));
+        
+        if (order) {
+            document.getElementById('orderIdInput').value = order.orderId;
+            displayOrder(order);
+        } else {
+            alert('No order found. Call (740) 818-3941');
+        }
+    }
+    
+    function displayOrder(order) {
+        currentOrder = order;
+        document.getElementById('lookupSection').style.display = 'none';
+        document.getElementById('orderDetails').style.display = 'block';
+        document.getElementById('orderNumber').textContent = `Order #${order.orderId}`;
+        document.getElementById('trackService').textContent = order.service;
+        
+        const statusMap = { 'pending': 'Pending', 'plumber_assigned': 'Plumber Assigned', 'completed': 'Completed' };
+        document.getElementById('orderStatus').textContent = statusMap[order.status] || order.status;
+    }
+    
+    function markJobComplete() {
+        if (confirm('Mark this job as complete?')) {
+            if (currentOrder) {
+                const orders = JSON.parse(localStorage.getItem('plumbing_orders') || '[]');
+                const completed = JSON.parse(localStorage.getItem('plumbing_completed') || '[]');
+                
+                const filtered = orders.filter(o => o.orderId !== currentOrder.orderId);
+                currentOrder.status = 'completed';
+                currentOrder.completedAt = new Date().toISOString();
+                completed.push(currentOrder);
+                
+                localStorage.setItem('plumbing_orders', JSON.stringify(filtered));
+                localStorage.setItem('plumbing_completed', JSON.stringify(completed));
+            }
+            
+            alert('Thank you! Please leave us a Google review.');
+            window.open(CONFIG.googleReviewLink, '_blank');
+            showPage('home');
+        }
+    }
+    
+    // Admin Functions
+    let adminTapCount = 0;
+    const logo = document.getElementById('mainLogo');
+    if (logo) {
+        logo.addEventListener('click', function() {
+            adminTapCount++;
+            clearTimeout(clickTimer);
+            clickTimer = setTimeout(() => { adminTapCount = 0; }, 2000);
+            if (adminTapCount >= 5) {
+                adminTapCount = 0;
+                showPage('admin');
+            }
+        });
+    }
+    
+    function adminLogin() {
+        if (document.getElementById('adminPassword').value === CONFIG.adminPassword) {
+            document.getElementById('adminLoginScreen').style.display = 'none';
+            document.getElementById('adminDashboardScreen').style.display = 'block';
+            loadDashboard();
+        } else {
+            alert('Incorrect password');
+        }
+    }
+    
+    function adminLogout() {
+        document.getElementById('adminLoginScreen').style.display = 'flex';
+        document.getElementById('adminDashboardScreen').style.display = 'none';
+    }
+    
+    function toggleTestMode() {
+        testModeEnabled = !testModeEnabled;
+        const btn = document.getElementById('testModeToggle');
+        btn.querySelector('span').textContent = `Test Mode: ${testModeEnabled ? 'ON' : 'OFF'}`;
+        btn.style.background = testModeEnabled ? 'var(--warning-yellow)' : '';
+        document.getElementById('testModeBanner').style.display = testModeEnabled ? 'block' : 'none';
+    }
+    
+    function loadDashboard() {
+        const orders = JSON.parse(localStorage.getItem('plumbing_orders') || '[]');
+        const completed = JSON.parse(localStorage.getItem('plumbing_completed') || '[]');
+        const active = orders.filter(o => o.status !== 'completed');
+        
+        document.getElementById
